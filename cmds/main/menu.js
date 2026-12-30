@@ -105,7 +105,7 @@ export default {
   name: "menu",
   aliases: ["help", "ayuda", "h", "menupanel"],
   category: "info",
-  description: "Muestra el menú interactivo principal y estético de Levi-MD",
+  description: "Muestra el menú interactivo principal y estético de Maed-MD",
   usage: ".menu [categoría]",
   cooldown: 2,
   priority: true,
@@ -119,7 +119,7 @@ export default {
     const attribution = "Basado en Shin-MD por riokuroxi-svg - github.com/riokuroxi-svg/Shin-MD";
     const prefix = ctx.usedPrefix || ".";
     const weather = await getWeatherSummary();
-    const channelUrl = globalThis.links?.channel || "https://whatsapp.com/channel/0029VbDBJk4BfxoCBx5ov41y";
+    const channelUrl = globalThis.links?.channel || "https://whatsapp.com/channel/0029Vb8ape7Dp2Q0NP9WcW2B";
 
     // ── Clasificación de Comandos ──
     // Un comando se dibuja una sola vez: primero su nombre canónico y después
@@ -372,8 +372,8 @@ export default {
 
     let headerText = `${greeting}\n\n`;
     headerText += `      *${pushName}*\n\n`;
-    headerText += `╭┈┈⫹⫺ *INFORMACIÓN LEVI-MD* ⫹⫺┈┈╮\n`;
-    headerText += `│ ◈ *Nombre* : *LEVI-MD*\n`;
+    headerText += `╭┈┈⫹⫺ *INFORMACIÓN MAED-MD* ⫹⫺┈┈╮\n`;
+    headerText += `│ ◈ *Nombre* : *MAED-MD*\n`;
     headerText += `│ ◈ *Versión* : *${version}*\n`;
     headerText += `│ ◈ *Motor* : \`Baileys Multi-Device\`\n`;
     headerText += `│ ◈ *Uptime* : *${uptimeFormatted}*\n`;
@@ -406,7 +406,7 @@ export default {
     // Va antes del menú y sale pequeña, cerrada, con la firma dentro:
     //   Buenas Noches 🌙
     //   Finaliza hoy a la(s) 2:57 p.m.
-    //   Creado por Roxi-svg
+    //   Creado por Maed snow
     // Apagada por defecto: son dos mensajes por cada `.menu`.
     if (String(process.env.MENU_EVENTO || "").toLowerCase() === "on") {
       const fin = new Date();
@@ -442,7 +442,7 @@ export default {
             `▸ Todos los comandos → \`${prefix}allmenu\`\n` +
             `▸ Convertir vídeo en Foto Live → \`${prefix}fotolive\`\n` +
             `📢 *Canal:* ${channelUrl}\n` +
-            `_Levi-MD v${version} • Levi_`;
+            `_Maed_MD v${version} • Maed_`;
 
           await enviarFotoLive(sock, ctx.chatId, {
             imagen: portada.buffer,
