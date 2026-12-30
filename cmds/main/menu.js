@@ -634,7 +634,7 @@ export default {
             `╰─────────────────────────⬣\n\n` +
             `_Toca el botón de abajo y elige una categoría._\n\n` +
             `📢 *Canal:* ${channelUrl}`,
-          pie: `${attribution} · Levi-MD v${version} • Levi`,
+          pie: `${attribution} · Maed-MD v${version} • Maed`,
           botones: botonesHoja,
           tituloHoja: "Por favor selecciona el menú",
           botonHoja: "☰ Ver categorías",
@@ -672,7 +672,7 @@ export default {
           headerText +
           readMore +
           fullCategoriesList +
-          `\n📢 *Canal Oficial:* ${channelUrl}\n_Levi-MD v${version} · Desarrollado por riokuroxi-svg_`,
+          `\n📢 *Canal Oficial:* ${channelUrl}\n_Maed_snow v${version} · Desarrollado por riokuroxi-svg_`,
         contextInfo: channelCtx,
       },
       { quoted: ctx.full },
